@@ -27,10 +27,11 @@ jobs:
 
       - name: Verify site routes
         run: |
+          node --test tests/*.test.mjs
           container=$(docker run --detach --read-only --tmpfs /tmp --cap-drop ALL \
             --publish 127.0.0.1:18080:8080 "$IMAGE")
           trap 'docker rm -f "$container" >/dev/null' EXIT
-          for file in index.html assets/site.css assets/email/*.png privacy/index.html terms/index.html support/index.html; do
+          for file in index.html assets/site.css assets/email/*.png first-100/index.html first-100/invitation.js privacy/index.html terms/index.html support/index.html; do
             route=${file%index.html}
             curl --fail --silent --show-error --retry 5 --retry-all-errors \
               "http://127.0.0.1:18080/$route" --output "$RUNNER_TEMP/response"

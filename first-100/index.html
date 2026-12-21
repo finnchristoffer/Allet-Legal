@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Your First 100 invitation · Allet</title>
+  <style>
+    * { box-sizing: border-box }
+    body { color: #301713; background: #fffaf2; font: 17px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; margin: 0 }
+    main { max-width: 32rem; margin: 0 auto; padding: 6vh 1.35rem 2rem; text-align: center }
+    img { display: block; margin: auto; max-width: 100%; height: auto }
+    .hero { margin-top: 1.6rem; border-radius: 1.6rem }
+    h1 { font-size: clamp(1.75rem, 7vw, 2.2rem); line-height: 1.15; letter-spacing: -.04em; margin: 1.5rem 0 .7rem }
+    p { margin: .8rem auto 1.4rem; max-width: 23rem }
+    a { color: #8b2917; font-weight: 600 }
+    #open { display: block; max-width: 20rem; margin: auto; text-decoration: none; padding: .85rem; font-weight: 700;
+      background: #d83a23; border-radius: 1rem; box-shadow: 0 4px #8b2917; color: white }
+    #open:active { transform: translateY(3px); box-shadow: 0 1px #8b2917 }
+    #open:focus-visible { outline: 3px solid #301713; outline-offset: 6px }
+    #open[hidden] { display: none }
+    small { display: block; color: #64554c; margin-top: 1.6rem }
+  </style>
+  <script src="invitation.js" defer></script>
+</head>
+<body>
+  <main>
+    <img src="../assets/email/wordmark.png" width="108" alt="Allet">
+    <img class="hero" src="../assets/email/first-100-hero.png" width="468" alt="First 100 coin">
+    <h1>Your First 100 invitation</h1>
+    <p id="instructions">Open the latest invitation on your iPhone. If the link is incomplete, request another one in Allet under Profile.</p>
+    <a id="open" hidden>Open Allet</a>
+    <small>Need help? <a href="../support/">Contact support</a></small>
+  </main>
+</body>
+</html>

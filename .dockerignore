@@ -2,6 +2,8 @@
 !index.html
 !assets/site.css
 !assets/email/*.png
+!first-100/index.html
+!first-100/invitation.js
 !privacy/index.html
 !support/index.html
 !terms/index.html
